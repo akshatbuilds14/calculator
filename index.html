@@ -167,7 +167,7 @@
     .keys button:active{transform:none}
   }
 </style>
-</head>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1a73e8"><link rel="apple-touch-icon" href="icon-192.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"></head>
 <body>
 <div class="wrap">
   <header class="intro">
@@ -721,5 +721,5 @@
   updateMemoryUI();
 })();
 </script>
-</body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}let dp;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;const b=document.createElement('button');b.textContent='Install App';b.style.cssText='position:fixed;right:16px;bottom:16px;z-index:9999;background:#1a73e8;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.25);cursor:pointer';b.onclick=async()=>{b.remove();dp.prompt();await dp.userChoice};document.body.appendChild(b)});</script></body>
 </html>
